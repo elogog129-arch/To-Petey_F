@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document sheet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24 L62,24 L74,36 L74,84 L34,84 Z" />
+    <path
+        android:fillColor="#D9D6FE"
+        android:pathData="M62,24 L74,36 L62,36 Z" />
+    <!-- Text lines -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M40,44 L68,44 L68,47 L40,47 Z M40,52 L68,52 L68,55 L40,55 Z M40,60 L60,60 L60,63 L40,63 Z" />
+    <!-- Arrow into PDF badge -->
+    <path
+        android:fillColor="#B3261E"
+        android:pathData="M52,66 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,64.6 L50.6,64.6 L50.6,61.4 L57.4,67 L50.6,72.6 L50.6,69.4 L45,69.4 Z" />
+</vector>

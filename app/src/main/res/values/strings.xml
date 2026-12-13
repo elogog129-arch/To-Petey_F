@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">To:Petey_F</string>
+
+    <string name="select_documents">Select documents</string>
+    <string name="no_documents">No documents selected yet.\nTap “Select documents” to choose one or more files.</string>
+    <string name="page_options">Conversion options</string>
+    <string name="page_size">Page size</string>
+    <string name="orientation">Orientation</string>
+    <string name="margins">Margins</string>
+    <string name="font_size">Base font size</string>
+    <string name="page_numbers">Show page numbers</string>
+    <string name="combine_images">Combine selected images into one PDF</string>
+    <string name="convert">Convert to PDF</string>
+    <string name="converting">Converting…</string>
+    <string name="converting_progress">Converting %1$d of %2$d…</string>
+    <string name="status_waiting">Waiting</string>
+    <string name="status_running">Converting</string>
+    <string name="status_success">Done</string>
+    <string name="status_failed">Failed</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="remove">Remove</string>
+    <string name="select_first">Select at least one document first.</string>
+    <string name="destination_failed">Could not create the destination PDF file.</string>
+    <string name="no_pdf_viewer">No PDF viewer app is installed.</string>
+    <string name="history_title">Conversion history</string>
+    <string name="settings_title">Default conversion settings</string>
+    <string name="history_empty">No conversions yet.</string>
+    <string name="history_cleared">History cleared.</string>
+    <string name="clear_history">Clear history</string>
+    <string name="history_menu">History</string>
+    <string name="settings_menu">Settings</string>
+    <string name="warning_prefix">Notes:</string>
+    <string name="open_result">Open PDF</string>
+    <string name="settings_hint">These defaults are used for every conversion. You can override them per conversion on the main screen.</string>
+    <string name="share_result">Share PDF</string>
+</resources>
